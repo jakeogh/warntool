@@ -20,6 +20,7 @@ def warn(
     devices: tuple[Path, ...],
     *,
     symlink_ok: bool,
+    full_disk: bool = False,
     msg: None | str = None,
     disk_size: None | str = None,
 ) -> None:
@@ -48,6 +49,10 @@ def warn(
             ic(disk_gib_set)
             raise ValueError("disks are not the same size!", sorted(disk_gib_set))
         print("", file=sys.stderr)
+
+        if full_disk:
+            continue
+
         if disk_size:
             answer = disk_size
         else:
