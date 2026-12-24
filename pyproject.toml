@@ -6,20 +6,20 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "warntool"
-version = "1!0.0.1798137952"
+version = "1!0.0.1798151942"
 description = "Short explination of what it does _here_"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
 ]
 dependencies = [
-    "asserttool @ git+https://github.com/jakeogh/asserttool@bfde02dad9bc7f1423b70febf80c2f1780a20624",
-    "eprint @ git+https://github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
-    "mounttool @ git+https://github.com/jakeogh/mounttool@f86323f87eec303228aa9a04a4cbc8774efef95c",
-    "pathtool @ git+https://github.com/jakeogh/pathtool@912fd753bbe5c0ec5385e75aff935135079a1222",
-    "run-command @ git+https://github.com/jakeogh/run-command@0582df0f1904a064925aeca717c6cd52f2cf2f73",
+    "asserttool @ git+https://github.com/jakeogh/asserttool@1d743e1ec937d78aa668fcfd8f2e8fbf0b7c5dde",
+    "eprint @ git+https://github.com/jakeogh/eprint@9bab85ad76591b2d491a08b29b6b541918bb5453",
+    "mounttool @ git+https://github.com/jakeogh/mounttool@004795c31c10401d946f1914fb9e6b77f30fb991",
+    "pathtool @ git+https://github.com/jakeogh/pathtool@11e42a85715bdfc0ee18704d28bd624d524f0673",
+    "hs @ git+https://github.com/jakeogh/hs@38f44d64cc8d12c41c5e6b470c3313a7a37c6f57",
 ]
 license = "ISC"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 
 [project.urls]
 Homepage = "https://github.com/jakeogh/warntool"
